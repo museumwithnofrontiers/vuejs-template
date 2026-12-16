@@ -27,7 +27,7 @@
     "globals": "^17.15.0",
     "npm-run-all2": "^9.1.0",
     "oxlint": "~1.97.0",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vue-eslint-parser": "^10.5.1"
   },
